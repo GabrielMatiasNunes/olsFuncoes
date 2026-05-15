@@ -7,4 +7,10 @@ public class utils {
     
     }
 
+    public static float calcularAcrescimo(float valor, float percentual){
+        float percentualCalculado = 1 + (percentual/100);
+        return valor * percentualCalculado;
+
+    }
+
 }
